@@ -1,0 +1,16 @@
+[
+	{
+		"day_of_week": "Monday",
+		"total_bookings": 7,
+		"total_rooms_booked": 7,
+		"total_rooms_available": 7,
+		"occupancy_percentage": "100.0000"
+	},
+	{
+		"day_of_week": "Tuesday",
+		"total_bookings": 3,
+		"total_rooms_booked": 3,
+		"total_rooms_available": 3,
+		"occupancy_percentage": "100.0000"
+	}
+]

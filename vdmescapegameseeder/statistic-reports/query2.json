@@ -1,0 +1,62 @@
+[
+	{
+		"id_room": 1,
+		"name": "absum",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 654
+	},
+	{
+		"id_room": 4,
+		"name": "aetas",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 312
+	},
+	{
+		"id_room": 5,
+		"name": "damno",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 493
+	},
+	{
+		"id_room": 2,
+		"name": "solio",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 289
+	},
+	{
+		"id_room": 6,
+		"name": "tremo",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 96
+	},
+	{
+		"id_room": 7,
+		"name": "umbra",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 175
+	},
+	{
+		"id_room": 10,
+		"name": "valde",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 275
+	},
+	{
+		"id_room": 8,
+		"name": "velit",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 294
+	},
+	{
+		"id_room": 9,
+		"name": "vergo",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 516
+	},
+	{
+		"id_room": 3,
+		"name": "vitae",
+		"total_bookings": 1,
+		"average_revenue_per_booking": 537
+	}
+]

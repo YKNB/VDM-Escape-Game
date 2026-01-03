@@ -1,0 +1,62 @@
+[
+	{
+		"id_employee": 1,
+		"firstName": "August",
+		"lastName": "Raynor",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 2,
+		"firstName": "Immanuel",
+		"lastName": "Kuhlman",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 3,
+		"firstName": "Russel",
+		"lastName": "Rice",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 4,
+		"firstName": "Berenice",
+		"lastName": "Bailey",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 5,
+		"firstName": "Rodger",
+		"lastName": "Grant",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 6,
+		"firstName": "Zoe",
+		"lastName": "Russel",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 7,
+		"firstName": "Orpha",
+		"lastName": "Renner",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 8,
+		"firstName": "Roderick",
+		"lastName": "Stamm",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 9,
+		"firstName": "Solon",
+		"lastName": "Mayert",
+		"avg_hours_available_per_day": "0.0000"
+	},
+	{
+		"id_employee": 10,
+		"firstName": "Bryce",
+		"lastName": "DuBuque",
+		"avg_hours_available_per_day": "0.0000"
+	}
+]
